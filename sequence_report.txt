@@ -1,0 +1,9 @@
+
+Sequence: NC_001416.1 Enterobacteria phage lambda, complete genome
+Length: 48502
+GC Content: 49.86%
+Nucleotide Composition:
+A: 12334
+T: 11986
+G: 12820
+C: 11362
